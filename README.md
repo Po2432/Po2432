@@ -1,4 +1,3 @@
-[![We Are Against ModDex](https://raw.githubusercontent.com/Po2432/Po2432/581feca0c3a9d12cd0d53d49fd0ab82230a1970b/anti-moddex-badge.svg)](https://po2432.github.io/Po2432/moddex.html#/badge)
 # About Me
 
 I'm a Minecraft modder and map maker.
@@ -6,3 +5,6 @@ I'm a Minecraft modder and map maker.
 ## Accounts
 - **CurseForge:** [Po2432's Profile](https://www.curseforge.com/members/po2432/projects)
 - **Modrinth:** [Po2432's Profile](https://modrinth.com/user/Po2432)
+
+
+![TRNC Flag](https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Turkish_Republic_of_Northern_Cyprus.svg) We support the sovereignty of the Turkish Republic of Northern Cyprus and its people's right to self-determination.

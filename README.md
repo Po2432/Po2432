@@ -7,4 +7,6 @@ I'm a Minecraft modder and map maker.
 - **Modrinth:** [Po2432's Profile](https://modrinth.com/user/Po2432)
 
 
-![TRNC Flag](https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Turkish_Republic_of_Northern_Cyprus.svg) We support the sovereignty of the Turkish Republic of Northern Cyprus and its people's right to self-determination.
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_the_Turkish_Republic_of_Northern_Cyprus.svg" alt="TRNC Flag" width="100">
+
+We support the sovereignty of the Turkish Republic of Northern Cyprus and its people's right to self-determination.
